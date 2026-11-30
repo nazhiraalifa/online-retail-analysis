@@ -314,7 +314,7 @@ with tab_data:
 | Data Integration | Gabung sheet 2009-2010 dan 2010-2011, hapus baris duplikat persis |
 | Quality Assessment | Ambil invoice berawalan **C** (cancelled); buang baris `Quantity > 0` (anomali); buang `StockCode` non-produk (POST, M, DOT, dst.) |
 | Missing Data | Baris tanpa `Customer ID` dipertahankan, hanya dikeluarkan pada analisis pelanggan |
-| Feature Construction | `Lost_Revenue = |Quantity| × Price`; ekstraksi tahun, bulan, hari, jam |
+| Feature Construction | `Lost_Revenue = abs(Quantity) × Price`; ekstraksi tahun, bulan, hari, jam |
 | Aggregation + Discretization | Dataset pelanggan, produk, dan waktu, masing-masing dengan label kategori |
 
 ### Catatan interpretasi
